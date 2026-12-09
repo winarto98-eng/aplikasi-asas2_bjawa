@@ -1,0 +1,1071 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<title>Latihan Soal ASAS 1 - Bahasa Jawa Kelas 2</title>
+<style>
+  :root {
+    --primary: #0d9488;
+    --primary-dark: #0f766e;
+    --secondary: #f59e0b;
+    --accent: #ec4899;
+    --success: #10b981;
+    --success-bg: #d1fae5;
+    --danger: #ef4444;
+    --danger-bg: #fee2e2;
+    --card: #ffffff;
+    --text: #1e293b;
+    --muted: #64748b;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+  body {
+    background: linear-gradient(135deg, #ccfbf1 0%, #fef3c7 52%, #fce7f3 100%);
+    min-height: 100vh;
+    color: var(--text);
+    padding-bottom: 94px;
+  }
+  .container { max-width: 850px; margin: 0 auto; padding: 14px; }
+
+  /* Hero Card */
+  .hero-card {
+    background: linear-gradient(135deg, #0f766e 0%, #0d9488 50%, #f59e0b 100%);
+    color: #fff;
+    border-radius: 22px;
+    padding: 24px 18px;
+    text-align: center;
+    box-shadow: 0 10px 25px rgba(13, 148, 136, 0.25);
+    margin-bottom: 18px;
+    border: 3px solid #fff;
+  }
+  .hero-badge {
+    display: inline-block;
+    background: #fef08a;
+    color: #0f766e;
+    font-weight: 800;
+    font-size: 0.78rem;
+    padding: 4px 14px;
+    border-radius: 999px;
+    letter-spacing: 0.8px;
+    margin-bottom: 8px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.15);
+  }
+  .hero-title { font-size: 1.42rem; font-weight: 900; line-height: 1.25; letter-spacing: 0.5px; text-shadow: 0 2px 4px rgba(0,0,0,0.2); }
+  .hero-sub { font-size: 1.05rem; font-weight: 800; margin-top: 8px; color: #fef08a; }
+  .hero-year { font-size: 0.9rem; margin-top: 4px; opacity: 0.95; font-weight: 600; }
+
+  /* Card */
+  .card {
+    background: var(--card);
+    border-radius: 20px;
+    padding: 20px;
+    box-shadow: 0 6px 20px rgba(15, 23, 42, 0.08);
+    border: 2px solid #99f6e4;
+    margin-bottom: 16px;
+  }
+
+  /* Login Form */
+  .form-group { margin-bottom: 16px; }
+  .form-label { display: block; font-weight: 700; margin-bottom: 6px; color: #334155; font-size: 0.98rem; }
+  .form-input {
+    width: 100%;
+    padding: 13px 16px;
+    border: 2px solid #cbd5e1;
+    border-radius: 14px;
+    font-size: 1rem;
+    transition: all 0.2s;
+    background: #f8fafc;
+  }
+  .form-input:focus { outline: none; border-color: var(--primary); background: #fff; box-shadow: 0 0 0 4px rgba(13, 148, 136, 0.16); }
+  .info-pills { display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; margin: 16px 0; }
+  .pill { background: #f0fdfa; border: 1.5px solid #5eead4; color: #0f766e; padding: 6px 12px; border-radius: 12px; font-size: 0.85rem; font-weight: 700; }
+
+  /* Buttons */
+  .btn {
+    display: inline-flex; align-items: center; justify-content: center; gap: 6px;
+    border: none; border-radius: 14px; padding: 13px 18px;
+    font-size: 0.98rem; font-weight: 800; cursor: pointer;
+    transition: transform 0.12s, box-shadow 0.12s, background 0.2s;
+    user-select: none;
+  }
+  .btn:active { transform: scale(0.97); }
+  .btn-primary { background: linear-gradient(135deg, #0d9488, #0284c7); color: #fff; box-shadow: 0 4px 12px rgba(13,148,136,0.3); width: 100%; font-size: 1.06rem; }
+  .btn-success { background: linear-gradient(135deg, #059669, #10b981); color: #fff; box-shadow: 0 4px 12px rgba(16,185,129,0.3); }
+  .btn-warning { background: linear-gradient(135deg, #f59e0b, #ea580c); color: #fff; box-shadow: 0 4px 12px rgba(245,158,11,0.3); }
+  .btn-danger { background: linear-gradient(135deg, #dc2626, #ef4444); color: #fff; box-shadow: 0 4px 12px rgba(239,68,68,0.3); }
+  .btn-outline { background: #fff; color: #334155; border: 2px solid #cbd5e1; }
+  .btn-sm { padding: 8px 13px; font-size: 0.86rem; border-radius: 10px; }
+
+  /* Sticky Top Bar */
+  .top-bar {
+    position: sticky; top: 8px; z-index: 40;
+    background: rgba(255,255,255,0.96); backdrop-filter: blur(8px);
+    border-radius: 16px; padding: 10px 14px;
+    display: flex; align-items: center; justify-content: space-between; gap: 8px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.08); border: 2px solid #99f6e4;
+    margin-bottom: 14px;
+  }
+  .timer-box {
+    background: #fef3c7; color: #b45309; border: 2px solid #fcd34d;
+    padding: 6px 12px; border-radius: 12px; font-weight: 900; font-size: 0.96rem;
+    display: flex; align-items: center; gap: 5px; font-variant-numeric: tabular-nums;
+  }
+  .timer-box.urgent { background: #fee2e2; color: #dc2626; border-color: #fca5a5; animation: pulse 1s infinite; }
+  @keyframes pulse { 50% { opacity: 0.7; } }
+
+  /* Question Meta */
+  .q-header { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px; margin-bottom: 10px; padding-bottom: 10px; border-bottom: 2px dashed #e2e8f0; }
+  .q-num-badge { background: #0d9488; color: #fff; font-weight: 800; padding: 5px 14px; border-radius: 999px; font-size: 0.94rem; }
+  .q-type-badge { background: #fef3c7; color: #92400e; font-weight: 700; padding: 4px 12px; border-radius: 999px; font-size: 0.82rem; border: 1px solid #fcd34d; }
+  .q-cog-badge { background: #fce7f3; color: #be185d; font-weight: 800; padding: 4px 10px; border-radius: 999px; font-size: 0.8rem; }
+
+  /* Stimulus & Dialogue Box */
+  .stimulus-box {
+    background: #f0fdfa; border: 2px solid #5eead4; border-radius: 16px;
+    padding: 12px; margin-bottom: 14px; text-align: center;
+  }
+  .stimulus-caption { font-size: 0.84rem; color: #0f766e; font-weight: 700; margin-top: 6px; }
+  .dialog-box {
+    background: #fffbeb; border-left: 5px solid #f59e0b; border-radius: 12px;
+    padding: 12px 14px; margin-bottom: 14px; font-size: 0.96rem; line-height: 1.65; color: #451a03;
+  }
+
+  .q-text { font-size: 1.05rem; line-height: 1.68; color: #0f172a; font-weight: 600; margin-bottom: 14px; }
+
+  /* Options PG */
+  .options-list { display: flex; flex-direction: column; gap: 10px; }
+  .option-item {
+    display: flex; align-items: center; gap: 12px;
+    padding: 12px 15px; border: 2px solid #cbd5e1; border-radius: 15px;
+    background: #fff; cursor: pointer; transition: all 0.15s;
+  }
+  .option-item:hover { border-color: #0d9488; background: #f0fdfa; }
+  .option-item.selected { border-color: #0d9488; background: #ccfbf1; box-shadow: 0 3px 10px rgba(13,148,136,0.12); }
+  .option-item.correct-opt { border-color: #10b981 !important; background: #d1fae5 !important; }
+  .option-item.wrong-opt { border-color: #ef4444 !important; background: #fee2e2 !important; }
+  .opt-marker {
+    min-width: 34px; height: 34px; border-radius: 10px;
+    background: #f1f5f9; color: #334155; font-weight: 800;
+    display: flex; align-items: center; justify-content: center; font-size: 0.98rem;
+    border: 1.5px solid #cbd5e1;
+  }
+  .option-item.selected .opt-marker { background: #0d9488; color: #fff; border-color: #0d9488; }
+  .opt-label-text { font-size: 0.98rem; line-height: 1.5; font-weight: 600; flex: 1; }
+
+  /* Visual Option Grid for Question 8 */
+  .visual-options-grid {
+    display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px;
+  }
+  .visual-option-card {
+    border: 2px solid #cbd5e1; border-radius: 16px; padding: 10px;
+    background: #fff; cursor: pointer; text-align: center; transition: all 0.15s;
+  }
+  .visual-option-card:hover { border-color: #0d9488; background: #f0fdfa; }
+  .visual-option-card.selected { border-color: #0d9488; background: #ccfbf1; }
+  .visual-option-card.correct-opt { border-color: #10b981 !important; background: #d1fae5 !important; }
+  .visual-option-card.wrong-opt { border-color: #ef4444 !important; background: #fee2e2 !important; }
+
+  /* Text Inputs for Isian / Uraian */
+  .input-boxes-wrap { display: flex; flex-direction: column; gap: 12px; }
+  .sub-input-group { background: #f8fafc; padding: 12px; border-radius: 14px; border: 1.5px solid #cbd5e1; }
+  .sub-input-label { font-size: 0.92rem; font-weight: 700; color: #0f766e; margin-bottom: 6px; display: block; }
+  .answer-input, .answer-textarea {
+    width: 100%; padding: 11px 14px; border: 2px solid #94a3b8; border-radius: 12px;
+    font-size: 1rem; font-weight: 600; background: #fff;
+  }
+  .answer-textarea { min-height: 76px; resize: vertical; line-height: 1.5; }
+  .answer-input:focus, .answer-textarea:focus { outline: none; border-color: #0d9488; box-shadow: 0 0 0 3px rgba(13,148,136,0.18); }
+
+  /* Feedback Box */
+  .feedback-box {
+    margin-top: 16px; border-radius: 16px; padding: 15px 16px;
+    border-width: 2.5px; border-style: solid; animation: fadeIn 0.25s ease;
+  }
+  @keyframes fadeIn { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: translateY(0); } }
+  .feedback-correct { background: var(--success-bg); border-color: var(--success); color: #065f46; }
+  .feedback-wrong { background: var(--danger-bg); border-color: var(--danger); color: #991b1b; }
+  .feedback-title { font-size: 1.1rem; font-weight: 900; margin-bottom: 6px; display: flex; align-items: center; gap: 8px; }
+  .feedback-exp { font-size: 0.96rem; line-height: 1.62; color: #1e293b; background: rgba(255,255,255,0.92); padding: 11px 13px; border-radius: 10px; margin-top: 6px; }
+
+  /* Bottom Navigation */
+  .bottom-nav {
+    position: fixed; bottom: 0; left: 0; right: 0; z-index: 50;
+    background: #ffffff; border-top: 2px solid #e2e8f0;
+    padding: 10px 14px; box-shadow: 0 -4px 16px rgba(0,0,0,0.08);
+  }
+  .bottom-nav-inner { max-width: 850px; margin: 0 auto; display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 8px; }
+
+  /* Map Grid */
+  .map-grid {
+    display: grid; grid-template-columns: repeat(7, 1fr); gap: 6px; margin-top: 10px;
+  }
+  @media (max-width: 520px) { .map-grid { grid-template-columns: repeat(5, 1fr); } }
+  .map-btn {
+    aspect-ratio: 1; border-radius: 10px; border: 2px solid #cbd5e1;
+    background: #fff; font-weight: 800; font-size: 0.88rem; cursor: pointer;
+    display: flex; align-items: center; justify-content: center; color: #334155;
+  }
+  .map-btn.active { border-color: #0d9488; box-shadow: 0 0 0 3px rgba(13,148,136,0.25); }
+  .map-btn.answered-correct { background: #10b981; color: #fff; border-color: #059669; }
+  .map-btn.answered-wrong { background: #ef4444; color: #fff; border-color: #dc2626; }
+
+  /* Modal */
+  .modal-backdrop {
+    position: fixed; inset: 0; background: rgba(15, 23, 42, 0.65);
+    display: none; align-items: center; justify-content: center; z-index: 100; padding: 16px;
+  }
+  .modal-backdrop.show { display: flex; }
+  .modal-box {
+    background: #fff; border-radius: 22px; max-width: 420px; width: 100%;
+    padding: 24px 20px; text-align: center; box-shadow: 0 20px 40px rgba(0,0,0,0.25);
+    border: 3px solid #99f6e4;
+  }
+  .modal-actions { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-top: 20px; }
+
+  /* Result Screen */
+  .score-circle {
+    width: 142px; height: 142px; border-radius: 50%;
+    background: linear-gradient(135deg, #0d9488, #0284c7);
+    color: #fff; display: flex; flex-direction: column; align-items: center; justify-content: center;
+    margin: 14px auto; border: 6px solid #facc15; box-shadow: 0 10px 25px rgba(13,148,136,0.3);
+  }
+  .score-val { font-size: 2.5rem; font-weight: 900; line-height: 1; }
+  .score-lbl { font-size: 0.85rem; font-weight: 700; opacity: 0.92; margin-top: 4px; }
+  .stat-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin: 16px 0; }
+  .stat-box { padding: 14px; border-radius: 16px; text-align: center; font-weight: 800; }
+  .stat-correct { background: #d1fae5; color: #065f46; border: 2px solid #6ee7b7; }
+  .stat-wrong { background: #fee2e2; color: #991b1b; border: 2px solid #fca5a5; }
+  .hidden { display: none !important; }
+</style>
+</head>
+<body>
+
+<div class="container">
+  <!-- HERO HEADER -->
+  <div class="hero-card">
+    <div class="hero-badge">ASESMEN SUMATIF AKHIR SEMESTER 1 • KURIKULUM MERDEKA</div>
+    <div class="hero-title">
+      APLIKASI SEDERHANA<br>
+      LATIHAN SOAL ASAS 1<br>
+      SEKOLAH DASAR
+    </div>
+    <div class="hero-sub">Kelas : II / 1 • Bahasa Jawa</div>
+    <div class="hero-year">Tahun Ajaran 2026/2027</div>
+  </div>
+
+  <!-- SCREEN 1: IDENTITAS -->
+  <div id="screen-start" class="card">
+    <h2 style="text-align:center; color:#0f766e; margin-bottom:6px; font-size:1.25rem;">Data Peserta Latihan</h2>
+    <p style="text-align:center; color:#64748b; font-size:0.92rem; margin-bottom:16px;">Isi nama lengkap dan kelasmu sebelum memulai latihan soal.</p>
+
+    <div class="info-pills">
+      <span class="pill">📚 35 Soal (15 PG, 15 Isian, 5 Uraian)</span>
+      <span class="pill">⏱️ Waktu 120 Menit (02:00:00)</span>
+      <span class="pill">🔊 Efek Suara Otomatis</span>
+    </div>
+
+    <div class="form-group">
+      <label class="form-label" for="input-nama">Nama Lengkap :</label>
+      <input type="text" id="input-nama" class="form-input" placeholder="Ketik nama lengkapmu di sini..." autocomplete="off">
+    </div>
+    <div class="form-group">
+      <label class="form-label" for="input-kelas">Kelas :</label>
+      <input type="text" id="input-kelas" class="form-input" value="2 (Dua)" placeholder="Contoh: 2A / 2B" autocomplete="off">
+    </div>
+    <p id="start-error" style="color:#dc2626; font-weight:700; font-size:0.9rem; margin-bottom:12px; display:none;">⚠️ Harap isi Nama Lengkap dan Kelas terlebih dahulu!</p>
+    <button class="btn btn-primary" onclick="startQuiz()">🚀 Mulai Mengerjakan Soal</button>
+  </div>
+
+  <!-- SCREEN 2: EXAM -->
+  <div id="screen-exam" class="hidden">
+    <div class="top-bar">
+      <div>
+        <div id="disp-student" style="font-weight:800; font-size:0.9rem; color:#0f172a;">Siswa</div>
+        <div id="disp-progress" style="font-size:0.8rem; color:#64748b; font-weight:700;">Terjawab: 0 / 35</div>
+      </div>
+      <div style="display:flex; align-items:center; gap:6px;">
+        <button class="btn btn-outline btn-sm" onclick="toggleMap()">🗺️ Peta Soal</button>
+        <div id="timer-display" class="timer-box">⏱️ 02:00:00</div>
+      </div>
+    </div>
+
+    <!-- Collapsible Question Map -->
+    <div id="question-map-card" class="card hidden" style="padding:14px;">
+      <div style="display:flex; justify-content:space-between; align-items:center;">
+        <strong style="color:#0f766e; font-size:0.95rem;">Peta Nomor Soal (1 – 35)</strong>
+        <button class="btn btn-sm btn-outline" onclick="toggleMap()">Tutup ✕</button>
+      </div>
+      <div style="display:flex; gap:12px; flex-wrap:wrap; font-size:0.78rem; margin-top:6px; font-weight:700;">
+        <span style="color:#059669;">■ Benar</span>
+        <span style="color:#dc2626;">■ Salah</span>
+        <span style="color:#64748b;">□ Belum Dijawab</span>
+      </div>
+      <div id="map-grid" class="map-grid"></div>
+    </div>
+
+    <!-- Question Container -->
+    <div id="question-card" class="card"></div>
+  </div>
+
+  <!-- SCREEN 3: RESULT -->
+  <div id="screen-result" class="card hidden">
+    <h2 style="text-align:center; color:#0f766e; font-size:1.35rem;">🏆 Hasil Latihan ASAS 1 Bahasa Jawa</h2>
+    <p id="res-identity" style="text-align:center; font-weight:700; color:#475569; margin-top:4px;"></p>
+
+    <div class="score-circle">
+      <div class="score-val" id="res-score">0</div>
+      <div class="score-lbl">NILAI AKHIR</div>
+    </div>
+
+    <div class="stat-grid">
+      <div class="stat-box stat-correct">
+        <div style="font-size:1.6rem;" id="res-correct">0</div>
+        <div>Jawaban Benar</div>
+      </div>
+      <div class="stat-box stat-wrong">
+        <div style="font-size:1.6rem;" id="res-wrong">0</div>
+        <div>Jawaban Salah</div>
+      </div>
+    </div>
+
+    <div style="display:flex; flex-direction:column; gap:10px; margin-top:14px;">
+      <button class="btn btn-primary" onclick="toggleFullReview()">📖 Lihat Pembahasan Lengkap Seluruh Soal</button>
+      <button class="btn btn-outline" onclick="location.reload()">🔄 Ulangi Latihan Dari Awal</button>
+    </div>
+
+    <div id="full-review-container" class="hidden" style="margin-top:20px; border-top:2px dashed #cbd5e1; padding-top:16px;"></div>
+  </div>
+</div>
+
+<!-- BOTTOM NAVIGATION -->
+<div id="bottom-nav" class="bottom-nav hidden">
+  <div class="bottom-nav-inner">
+    <button id="btn-prev" class="btn btn-outline" onclick="prevQuestion()">⬅️ Sebelumnya</button>
+    <button id="btn-finish" class="btn btn-danger" onclick="openConfirmModal()">🏁 Selesai</button>
+    <button id="btn-next" class="btn btn-primary" onclick="nextQuestion()">Berikutnya ➡️</button>
+  </div>
+</div>
+
+<!-- CONFIRMATION MODAL -->
+<div id="confirm-modal" class="modal-backdrop">
+  <div class="modal-box">
+    <div style="font-size:2.6rem; margin-bottom:8px;">🤔</div>
+    <h3 style="color:#0f172a; font-size:1.15rem; line-height:1.4;">Apakah anda yakin akan mengumpulkan jawaban?</h3>
+    <p id="modal-unanswered-info" style="color:#64748b; font-size:0.9rem; margin-top:8px;"></p>
+    <div class="modal-actions">
+      <button class="btn btn-warning" onclick="closeConfirmModal()">Teliti Jawaban Lagi</button>
+      <button class="btn btn-success" onclick="submitQuiz()">Yakin</button>
+    </div>
+  </div>
+</div>
+
+<script>
+// Web Audio API Synthesizer (Tanpa file eksternal)
+const AudioCtx = window.AudioContext || window.webkitAudioContext;
+let audioCtx = null;
+function playSound(isCorrect) {
+  try {
+    if (!audioCtx) audioCtx = new AudioCtx();
+    if (audioCtx.state === 'suspended') audioCtx.resume();
+    const now = audioCtx.currentTime;
+    if (isCorrect) {
+      [523.25, 659.25, 783.99, 1046.50].forEach((freq, idx) => {
+        const osc = audioCtx.createOscillator();
+        const gain = audioCtx.createGain();
+        osc.type = 'triangle';
+        osc.frequency.setValueAtTime(freq, now + idx * 0.08);
+        gain.gain.setValueAtTime(0.22, now + idx * 0.08);
+        gain.gain.exponentialRampToValueAtTime(0.001, now + idx * 0.08 + 0.28);
+        osc.connect(gain); gain.connect(audioCtx.destination);
+        osc.start(now + idx * 0.08); osc.stop(now + idx * 0.08 + 0.29);
+      });
+    } else {
+      [300, 220].forEach((freq, idx) => {
+        const osc = audioCtx.createOscillator();
+        const gain = audioCtx.createGain();
+        osc.type = 'sawtooth';
+        osc.frequency.setValueAtTime(freq, now + idx * 0.16);
+        gain.gain.setValueAtTime(0.18, now + idx * 0.16);
+        gain.gain.exponentialRampToValueAtTime(0.001, now + idx * 0.16 + 0.28);
+        osc.connect(gain); gain.connect(audioCtx.destination);
+        osc.start(now + idx * 0.16); osc.stop(now + idx * 0.16 + 0.29);
+      });
+    }
+  } catch (e) {}
+}
+
+// 35 Soal Presisi Mengikuti Kisi-Kisi ASAS 1 Bahasa Jawa Kelas 2 (TA 2026/2027)
+const questions = [
+  // No 1-15: Pilihan Ganda
+  {
+    num: 1, type: 'PG', cognitive: 'L1', topic: 'Pacelathon prasaja',
+    stimulus: `<div class="dialog-box"><strong>Wacanen teks pacelathon ing ngisor iki!</strong><br><strong>Bima</strong> : "Sugeng enjang, Pak Guru."<br><strong>Pak Guru</strong> : "Sugeng enjang, Bima. Kok esuk banget wis tekan sekolah?"<br><strong>Bima</strong> : "Inggih, Pak. Dinten menika kula piket nyapu kelas."</div>`,
+    text: `Sapa wae paraga (tokoh) kang ana ing teks pacelathon ing dhuwur?`,
+    options: [
+      `Bima lan Pak Guru`,
+      `Bima lan Ibu`,
+      `Siti lan Pak Guru`
+    ],
+    answer: 0,
+    explanation: `Miturut teks pacelathon ing dhuwur, paraga kang lagi guneman yaiku <b>Bima</b> lan <b>Pak Guru</b>.`
+  },
+  {
+    num: 2, type: 'PG', cognitive: 'L1', topic: 'Pacelathon prasaja',
+    stimulus: `<div class="dialog-box"><strong>Bima</strong> : "Sugeng enjang, Pak Guru."<br><strong>Pak Guru</strong> : "Sugeng enjang, Bima. Kok esuk banget wis tekan sekolah?"<br><strong>Bima</strong> : "Inggih, Pak. Dinten menika kula piket nyapu kelas."</div>`,
+    text: `Geneya Bima wis tekan sekolah esuk banget?`,
+    options: [
+      `Amarga Bima piket nyapu kelas`,
+      `Amarga Bima lali nggawa buku`,
+      `Amarga Bima arep dolanan bal-balan`
+    ],
+    answer: 0,
+    explanation: `Ing wangsulane Bima cetha disebutake: <em>"Dinten menika kula piket nyapu kelas."</em>`
+  },
+  {
+    num: 3, type: 'PG', cognitive: 'L2', topic: 'Ragam basa',
+    stimulus: `<div class="dialog-box"><strong>Rani</strong> : "Bu, nyuwun pangapunten, kula badhe tumbas buku tulis kalih."<br><strong>Bu Dewi</strong> : "Iya, Nduk. Iki bukune, regane nem ewu rupiah."</div>`,
+    text: `Ragam basa apa kang digunakake Rani nalika matur marang Bu Dewi ing pacelathon dhuwur?`,
+    options: [
+      `Basa Krama`,
+      `Basa Ngoko Lugu`,
+      `Basa Indonesia`
+    ],
+    answer: 0,
+    explanation: `Rani matur marang wong sing luwih tuwa (Bu Dewi) nggunakake tembung <em>nyuwun pangapunten, kula, badhe, tumbas, kalih</em> kang kalebu <b>Basa Krama</b>.`
+  },
+  {
+    num: 4, type: 'PG', cognitive: 'L3', topic: 'Pacelathon prasaja',
+    text: `Siti lan Lani lagi rembugan arep ngresiki taman kelas bareng-bareng supaya katon asri. Ancas (tujuan) saka pacelathon kang ditindakake Siti lan Lani yaiku ....`,
+    options: [
+      `Ngajak kerja bakti ngresiki taman kelas supaya asri`,
+      `Nesu marang kanca sing ora gelem piket`,
+      `Pamitan arep mulih saka sekolah`
+    ],
+    answer: 0,
+    explanation: `Ancas pacelathon yaiku tujuan utawa maksud rembugan, yaiku ngajak gotong royong ngresiki taman kelas.`
+  },
+  {
+    num: 5, type: 'PG', cognitive: 'L2', topic: 'Ragam basa',
+    text: `Nalika matur nyuwun pamit arep mangkat sekolah marang Bapak lan Ibu ing omah, kita kudu nggunakake ragam basa ....`,
+    options: [
+      `Basa Krama (alus lan sopan)`,
+      `Basa Ngoko Lugu (kasar)`,
+      `Basa sembarangan`
+    ],
+    answer: 0,
+    explanation: `Matur marang wong tuwa (Bapak lan Ibu) kudu nganggo <b>Basa Krama</b> minangka wujud rasa urmat lan sopan santun.`
+  },
+  {
+    num: 6, type: 'PG', cognitive: 'L2', topic: 'Crita wayang',
+    text: `Ing crita wayang, ana kelompok sedulur lima kang duwe watak becik lan seneng mbela kabeneran, sarta sedulur satus kang duwe watak ala. Sedulur lima kang duwe watak becik diarani ....`,
+    options: [
+      `Pandhawa`,
+      `Kurawa`,
+      `Punakawan`
+    ],
+    answer: 0,
+    explanation: `<b>Pandhawa</b> yaiku putrane Prabu Pandhu Dewanata kang cacahe ana lima lan nduweni watak becik, adil, sarta seneng mbela kabeneran.`
+  },
+  {
+    num: 7, type: 'PG', cognitive: 'L1', topic: 'Crita wayang',
+    text: `Putrane Prabu Pandhu Dewanata kang nomer loro (panenggak Pandhawa) lan awake gedhe dhuwur gagah prakosa yaiku ....`,
+    options: [
+      `Werkudara (Bima)`,
+      `Puntadewa (Yudhistira)`,
+      `Nakula`
+    ],
+    answer: 0,
+    explanation: `<b>Werkudara</b> utawa <b>Bima</b> yaiku panenggak Pandhawa (putra nomer 2) kang pawakane gedhe dhuwur, gagah prakosa, lan duwe kuku Pancanaka.`
+  },
+  {
+    num: 8, type: 'PG', cognitive: 'L2', topic: 'Crita wayang',
+    isVisualOptions: true,
+    text: `Gatekna gambar tokoh wayang ing ngisor iki! Endi gambar tokoh Pandhawa <b>Werkudara</b> (cirine duwe kuku Pancanaka, gelung minangkara, lan awake gagah gedhe)?`,
+    options: [
+      {
+        label: `Tokoh A (Gelung Minangkara & Kuku Pancanaka)`,
+        svg: `<svg width="115" height="105" viewBox="0 0 115 105">
+          <rect width="115" height="105" rx="12" fill="#fef3c7"/>
+          <path d="M44 26 Q38 10 56 12 Q68 13 64 26 Z" fill="#1e293b"/>
+          <circle cx="57" cy="36" r="13" fill="#f59e0b"/>
+          <circle cx="53" cy="34" r="2" fill="#000"/><circle cx="62" cy="34" r="2" fill="#000"/>
+          <path d="M51 41 Q57 44 63 41" stroke="#000" stroke-width="2" fill="none"/>
+          <rect x="38" y="49" width="38" height="34" rx="8" fill="#b45309"/>
+          <path d="M38 56 L22 68 L30 70 L20 75" stroke="#1e293b" stroke-width="3" fill="none"/>
+          <path d="M76 56 L92 68 L84 70 L94 75" stroke="#1e293b" stroke-width="3" fill="none"/>
+          <text x="57" y="98" font-size="11" font-weight="bold" text-anchor="middle" fill="#78350f">Werkudara</text>
+        </svg>`
+      },
+      {
+        label: `Tokoh B (Weteng Mblendhuk & Kuncung)`,
+        svg: `<svg width="115" height="105" viewBox="0 0 115 105">
+          <rect width="115" height="105" rx="12" fill="#e0f2fe"/>
+          <path d="M57 12 Q65 18 57 24" stroke="#fff" stroke-width="4" fill="none"/>
+          <circle cx="57" cy="35" r="14" fill="#fde68a"/>
+          <circle cx="52" cy="33" r="2.2" fill="#000"/><circle cx="62" cy="33" r="2.2" fill="#000"/>
+          <path d="M51 41 Q57 46 63 41" stroke="#000" stroke-width="2" fill="none"/>
+          <ellipse cx="57" cy="67" rx="24" ry="18" fill="#1e293b"/>
+          <text x="57" y="98" font-size="11" font-weight="bold" text-anchor="middle" fill="#0369a1">Semar</text>
+        </svg>`
+      },
+      {
+        label: `Tokoh C (Irung Dawa & Awak Dhuwur Kuru)`,
+        svg: `<svg width="115" height="105" viewBox="0 0 115 105">
+          <rect width="115" height="105" rx="12" fill="#dcfce7"/>
+          <circle cx="55" cy="33" r="12" fill="#fde68a"/>
+          <path d="M67 33 L86 36 L67 39" fill="#fde68a" stroke="#b45309" stroke-width="1"/>
+          <rect x="46" y="46" width="18" height="38" rx="6" fill="#047857"/>
+          <text x="57" y="98" font-size="11" font-weight="bold" text-anchor="middle" fill="#065f46">Petruk</text>
+        </svg>`
+      }
+    ],
+    answer: 0,
+    explanation: `<b>Werkudara (Bima)</b> kalebu tokoh Pandhawa kanthi ciri gelung minangkara, awak gedhe gagah, lan kuku Pancanaka. Dene Semar lan Petruk kalebu Punakawan.`
+  },
+  {
+    num: 9, type: 'PG', cognitive: 'L1', topic: 'Crita wayang',
+    text: `Ing crita wayang Pandhawa, pambarepe Pandhawa (putra nomer siji) kang duwe watak sabar, jujur, lan ora tau nesu yaiku ....`,
+    options: [
+      `Puntadewa (Yudhistira)`,
+      `Janaka (Arjuna)`,
+      `Sadewa`
+    ],
+    answer: 0,
+    explanation: `<b>Puntadewa</b> utawa <b>Yudhistira</b> yaiku pambarepe Pandhawa kang watake sabar, jujur, adil, lan wicaksana.`
+  },
+  {
+    num: 10, type: 'PG', cognitive: 'L2', topic: 'Crita wayang',
+    text: `Sajroning crita pewayangan Jawa, <b>Punakawan</b> (Semar, Gareng, Petruk, Bagong) nduweni teges yaiku ....`,
+    options: [
+      `Abdi utawa pamomong kang setya ngancani lan menehi pitutur marang Pandhawa`,
+      `Mungsuh bebuyutane Pandhawa saka negara Astina`,
+      `Raja agung kang nguwasani kabeh negara`
+    ],
+    answer: 0,
+    explanation: `<b>Punakawan</b> tegese <b>abdi utawa pamomong kang setya</b> ngancani, nglipur, lan menehi pitutur becik marang para satriya Pandhawa.`
+  },
+  {
+    num: 11, type: 'PG', cognitive: 'L1', topic: 'Gamelan jawa',
+    text: `Piranti gamelan Jawa kayata gong, bonang, saron, lan kenong carane ngunekake yaiku kanthi cara ....`,
+    options: [
+      `Dithuthuk (ditabuh)`,
+      `Disebul`,
+      `Digesek`
+    ],
+    answer: 0,
+    explanation: `Umume piranti gamelan Jawa (gong, saron, bonang, kenong, kempul) carane ngunekake yaiku <b>dithuthuk</b> utawa <b>ditabuh</b>.`
+  },
+  {
+    num: 12, type: 'PG', cognitive: 'L3', topic: 'Gamelan jawa',
+    stimulus: `
+      <div class="stimulus-box">
+        <svg width="240" height="115" viewBox="0 0 240 115">
+          <line x1="40" y1="15" x2="200" y2="15" stroke="#78350f" stroke-width="7" stroke-linecap="round"/>
+          <line x1="55" y1="15" x2="45" y2="105" stroke="#78350f" stroke-width="6"/>
+          <line x1="185" y1="15" x2="195" y2="105" stroke="#78350f" stroke-width="6"/>
+          <line x1="95" y1="15" x2="102" y2="32" stroke="#475569" stroke-width="2"/>
+          <line x1="145" y1="15" x2="138" y2="32" stroke="#475569" stroke-width="2"/>
+          <circle cx="120" cy="60" r="32" fill="#f59e0b" stroke="#b45309" stroke-width="3"/>
+          <circle cx="120" cy="60" r="10" fill="#fef08a" stroke="#b45309" stroke-width="2"/>
+        </svg>
+        <div class="stimulus-caption">Gambar Piranti Gamelan Jawa</div>
+      </div>`,
+    text: `Gatekna gambar piranti gamelan ing dhuwur! Jeneng piranti gamelan kang digantung ing gayor lan swarane <em>"gung... gung..."</em> yaiku ....`,
+    options: [
+      `Gong`,
+      `Kendhang`,
+      `Suling`
+    ],
+    answer: 0,
+    explanation: `Gambar kasebut yaiku <b>Gong</b>, piranti gamelan paling gedhe kang digantung ing gayor lan dithuthuk nganggo tabuh bundher.`
+  },
+  {
+    num: 13, type: 'PG', cognitive: 'L3', topic: 'Gamelan jawa',
+    text: `Saron lan demung minangka piranti gamelan kang wujud wilahan logam. Nalika nabuh saron utawa demung, cacahing tabuh kang dicekel dening niyaga ana ....`,
+    options: [
+      `1 (siji) tabuh ing tangan tengen`,
+      `2 (loro) tabuh ing tangan tengen lan kiwa`,
+      `3 (telu) tabuh bebarengan`
+    ],
+    answer: 0,
+    explanation: `Nalika nabuh saron utawa demung, tangan tengen nyekel <b>1 (siji) tabuh</b> kanggo nuthuk wilah, dene tangan kiwa mijet wilah supaya swarane ora dengung.`
+  },
+  {
+    num: 14, type: 'PG', cognitive: 'L1', topic: 'Tembang dolanan',
+    text: `Salah siji ciri (karakteristik) tembang dolanan kang biasa ditembangake dening bocah-bocah yaiku ....`,
+    options: [
+      `Basane prasaja (gampang dimangerteni) lan cengkoke seneng/gembira`,
+      `Basane angel banget lan nggawe sedhih`,
+      `Mung kena ditembangake dening wong tuwa wae`
+    ],
+    answer: 0,
+    explanation: `Tembang dolanan nduweni karakteristik basane prasaja (sederhana), gampang diapalake, cengkoke gembira, lan ditembangake sinambi dolanan.`
+  },
+  {
+    num: 15, type: 'PG', cognitive: 'L1', topic: 'Adat budaya jawa',
+    text: `Tradisi adat budaya Jawa kang ditindakake kanggo slametan bayi umur pitung sasi (7 bulan) nalika mudhun lemah pisanan diarani ....`,
+    options: [
+      `Tedhak siten`,
+      `Sekaten`,
+      `Grebeg Mulud`
+    ],
+    answer: 0,
+    explanation: `<b>Tedhak siten</b> (mudhun lemah) yaiku tradisi adat Jawa kanggo bocah bayi umur pitung lapan (7 sasi) minangka tandha syukur nalika pisanan ngambah lemah.`
+  },
+
+  // No 16-30: Isian Singkat
+  {
+    num: 16, type: 'Isian', cognitive: 'L1', topic: 'Pacelathon prasaja',
+    text: `Guneman utawa omong-omongan ing antarane wong loro utawa luwih ing basa Jawa diarani ....`,
+    fields: [{ label: 'Tembung liyane guneman/percakapan (pacelathon):', accepted: ['pacelathon', 'pachelaton'] }],
+    explanation: `Omong-omongan utawa percakapan ing basa Jawa diarani <b>pacelathon</b>.`
+  },
+  {
+    num: 17, type: 'Isian', cognitive: 'L1', topic: 'Pacelathon prasaja',
+    text: `Sebutna <b>2 ciri-ciri pacelathon</b> kang kokmangerteni ing kothak ngisor iki!`,
+    fields: [
+      { label: '1. Ciri-ciri pacelathon kapisan:', accepted: ['ditindakake wong loro utawa luwih', 'wong loro utawa luwih', 'ana paraga', 'ana topik', 'ana tema', 'nggunakake ukara langsung', 'tandha petik', 'unggah ungguh basa', 'ragam basa'] },
+      { label: '2. Ciri-ciri pacelathon kapindho:', accepted: ['ditindakake wong loro utawa luwih', 'wong loro utawa luwih', 'ana paraga', 'ana topik', 'ana tema', 'nggunakake ukara langsung', 'tandha petik', 'unggah ungguh basa', 'ragam basa'] }
+    ],
+    explanation: `Ciri-ciri pacelathon ing antarane: <b>ditindakake dening wong loro utawa luwih</b>, <b>ana topik/tema rembugan</b>, <b>nggunakake ukara langsung (tandha petik)</b>, lan <b>nggatekake unggah-ungguh basa</b>.`
+  },
+  {
+    num: 18, type: 'Isian', cognitive: 'L1', topic: 'Ragam basa',
+    text: `Ragam basa Jawa kaperang dadi loro sing baku, yaiku basa <b>ngoko</b> lan basa ....`,
+    fields: [{ label: 'Pasangane basa ngoko (krama):', accepted: ['krama', 'basa krama'] }],
+    explanation: `Ragam basa Jawa sing baku ana loro, yaiku <b>basa ngoko</b> lan <b>basa krama</b>.`
+  },
+  {
+    num: 19, type: 'Isian', cognitive: 'L2', topic: 'Ragam basa',
+    text: `Ukara ngoko: <em>"Ibu <b>mangan</b> sega goreng."</em><br>Tembung <b>mangan</b> yen diowahi dadi basa krama inggil kanggo wong tuwa yaiku ....`,
+    fields: [{ label: 'Basa krama inggile tembung "mangan" (dhahar):', accepted: ['dhahar', 'dahar'] }],
+    explanation: `Tembung ngoko <b>mangan</b> yen kanggo wong tuwa (krama inggil) owah dadi <b>dhahar</b> (<em>Ibu dhahar sekul goreng</em>).`
+  },
+  {
+    num: 20, type: 'Isian', cognitive: 'L1', topic: 'Ragam basa',
+    text: `Gatekna ukara iki: <em>"Kowe arep lunga menyang ngendi?"</em><br>Ukara kasebut nggunakake ragam basa ....`,
+    fields: [{ label: 'Ragam basa ukara ing dhuwur (ngoko / ngoko lugu):', accepted: ['ngoko', 'ngoko lugu', 'basa ngoko'] }],
+    explanation: `Ukara <em>"Kowe arep lunga menyang ngendi?"</em> nggunakake ragam <b>basa ngoko</b> (ngoko lugu) amarga nganggo tembung <em>kowe, arep, lunga, ngendi</em>.`
+  },
+  {
+    num: 21, type: 'Isian', cognitive: 'L2', topic: 'Crita wayang',
+    text: `Sajroning Pandhawa Lima, ana sedulur kembar ragil (nomer papat lan nomer lima). Jenenge sedulur kembar kasebut yaiku <b>Nakula</b> lan ....`,
+    fields: [{ label: 'Kembarane Nakula (Sadewa):', accepted: ['sadewa'] }],
+    explanation: `Sedulur kembar ragil ing Pandhawa Lima yaiku <b>Nakula</b> lan <b>Sadewa</b>.`
+  },
+  {
+    num: 22, type: 'Isian', cognitive: 'L3', topic: 'Crita wayang',
+    text: `Raden Janaka (Arjuna) minangka panengahing Pandhawa nduweni kasatriyan (papan panggonan) ing ....`,
+    fields: [{ label: 'Kasatriyane Raden Janaka/Arjuna (Madukara):', accepted: ['madukara', 'kasatriyan madukara'] }],
+    explanation: `Kasatriyane Raden Janaka (Arjuna) yaiku ing <b>Madukara</b>. (Dene Puntadewa ing Ngamarta, lan Werkudara ing Jodhipati).`
+  },
+  {
+    num: 23, type: 'Isian', cognitive: 'L2', topic: 'Crita wayang',
+    text: `Raden Werkudara (Bima) iku tokoh Pandhawa kang nduweni watak kendel (wani), gagah prakosa, lan ora tau .... (ngapusi).`,
+    fields: [{ label: 'Watake Werkudara ora tau ngapusi (jujur / goroh):', accepted: ['goroh', 'ngapusi', 'jujur'] }],
+    explanation: `Werkudara nduweni watak <b>jujur</b> lan ora tau <b>goroh</b> (ngapusi) marang sapa wae.`
+  },
+  {
+    num: 24, type: 'Isian', cognitive: 'L2', topic: 'Crita wayang',
+    text: `Tokoh Punakawan kang awake lemu banget, wetenge mblendhuk, lan dadi bapake Gareng, Petruk, sarta Bagong yaiku Kyai ....`,
+    fields: [{ label: 'Jeneng bapake Punakawan (Semar):', accepted: ['semar', 'kyai semar'] }],
+    explanation: `Bapake para Punakawan (Gareng, Petruk, Bagong) yaiku <b>Semar</b>.`
+  },
+  {
+    num: 25, type: 'Isian', cognitive: 'L1', topic: 'Crita wayang',
+    text: `Tokoh Punakawan kang irunge mancung dawa lan awake dhuwur kuru yaiku ....`,
+    fields: [{ label: 'Jeneng Punakawan sing irunge dawa (Petruk):', accepted: ['petruk'] }],
+    explanation: `Punakawan kang irunge dawa lan awake dhuwur yaiku <b>Petruk</b> (Kantong Bolong).`
+  },
+  {
+    num: 26, type: 'Isian', cognitive: 'L3', topic: 'Gamelan',
+    text: `Piranti gamelan Jawa kang cara ngunekake <b>dikebuk</b> utawa <b>ditepak</b> nganggo epek-epek tangan kanggo ngatur irama yaiku ....`,
+    fields: [{ label: 'Jeneng gamelan sing dikebuk nganggo tangan (kendhang):', accepted: ['kendhang', 'kendang'] }],
+    explanation: `<b>Kendhang</b> yaiku piranti gamelan kang carane ngunekake ditepak/dikebuk nganggo epek-epek tangan kanggo ngatur irama.`
+  },
+  {
+    num: 27, type: 'Isian', cognitive: 'L2', topic: 'Gamelan',
+    text: `Piranti gamelan Jawa kang digawe saka pring (bambu) lan cara ngunekake kanthi cara <b>disebul</b> yaiku ....`,
+    fields: [{ label: 'Jeneng gamelan sing disebul (suling):', accepted: ['suling', 'seruling'] }],
+    explanation: `<b>Suling</b> digawe saka pring lan carane ngunekake kanthi cara <b>disebul</b>.`
+  },
+  {
+    num: 28, type: 'Isian', cognitive: 'L1', topic: 'Gamelan',
+    stimulus: `
+      <div class="stimulus-box">
+        <svg width="240" height="90" viewBox="0 0 240 90">
+          <rect x="20" y="45" width="200" height="30" rx="6" fill="#92400e" stroke="#451a03" stroke-width="2"/>
+          <rect x="30" y="34" width="22" height="10" rx="2" fill="#f59e0b" stroke="#b45309"/>
+          <rect x="57" y="34" width="22" height="10" rx="2" fill="#f59e0b" stroke="#b45309"/>
+          <rect x="84" y="34" width="22" height="10" rx="2" fill="#f59e0b" stroke="#b45309"/>
+          <rect x="111" y="34" width="22" height="10" rx="2" fill="#f59e0b" stroke="#b45309"/>
+          <rect x="138" y="34" width="22" height="10" rx="2" fill="#f59e0b" stroke="#b45309"/>
+          <rect x="165" y="34" width="22" height="10" rx="2" fill="#f59e0b" stroke="#b45309"/>
+          <rect x="192" y="34" width="22" height="10" rx="2" fill="#f59e0b" stroke="#b45309"/>
+        </svg>
+        <div class="stimulus-caption">Gambar Gamelan Wilahan Logam (7 Wilah)</div>
+      </div>`,
+    text: `Gatekna gambar piranti gamelan wilahan ing dhuwur! Jeneng piranti gamelan kasebut yaiku ....`,
+    fields: [{ label: 'Jeneng gamelan ing gambar (saron / demung / peking):', accepted: ['saron', 'demung', 'peking'] }],
+    explanation: `Gambar kasebut yaiku <b>Saron</b> (utawa <b>Demung</b>), piranti gamelan awujud wilahan logam kang ditata ing dhuwur rancakan kayu.`
+  },
+  {
+    num: 29, type: 'Isian', cognitive: 'L1', topic: 'Tembang dolanan',
+    text: `Lanjutna lirik tembang dolanan ing ngisor iki!<br><em>"Gundhul-gundhul pacul cul, gembelengan. Nyunggi-nyunggi wakul kul, ...."</em>`,
+    fields: [{ label: 'Terusane lirik tembang (gembelengan):', accepted: ['gembelengan'] }],
+    explanation: `Lirik tembang <em>Gundhul-Gundhul Pacul</em>: <em>"Gundhul-gundhul pacul cul, gembelengan. Nyunggi-nyunggi wakul kul, <b>gembelengan</b>."</em>`
+  },
+  {
+    num: 30, type: 'Isian', cognitive: 'L3', topic: 'Adat budaya jawa',
+    text: `Ing upacara tradisi <b>Tedhak Siten</b>, bayi dilebokake ing njero kurungan pitik kang wis diisi maneka warna dolanan lan piranti (kayata buku, pulpen, dhuwit) kanggo milih barang sing disenengi. Piranti kanggo ngurungi bayi ing tedhak siten diarani .... ayam.`,
+    fields: [{ label: 'Jeneng piranti ing tedhak siten (kurungan):', accepted: ['kurungan', 'kurungan ayam', 'kurungan pitik'] }],
+    explanation: `Salah siji prosesi Tedhak Siten yaiku bayi dilebokake ing njero <b>kurungan</b> ayam kang wis dipajang maneka warna barang.`
+  },
+
+  // No 31-35: Uraian
+  {
+    num: 31, type: 'Uraian', cognitive: 'L2', topic: 'Ragam basa',
+    text: `Owahi ukara <b>Basa Ngoko</b> ing ngisor iki dadi <b>Basa Krama</b> kang bener!<br>
+    a. <em>"Aku tuku buku."</em><br>
+    b. <em>"Bapak turu ing kamar."</em>`,
+    fields: [
+      { label: 'a. Basa Krama saka "Aku tuku buku":', keywords: ['kula', 'tumbas', 'buku'] },
+      { label: 'b. Basa Krama saka "Bapak turu ing kamar":', keywords: ['bapak', 'sare', 'wonten', 'ing', 'kamar'] }
+    ],
+    explanation: `a. <em>"Aku tuku buku"</em> → <b>"Kula tumbas buku."</b> (aku = kula, tuku = tumbas).<br>b. <em>"Bapak turu ing kamar"</em> → <b>"Bapak sare wonten ing kamar."</b> (turu = sare, ing = wonten ing).`
+  },
+  {
+    num: 32, type: 'Uraian', cognitive: 'L1', topic: 'Crita wayang',
+    text: `Sebutna <b>5 jeneng tokoh Pandhawa Lima</b> kanthi urut wiwit saka pambarep nganti ragil ing kothak ngisor iki!`,
+    fields: [
+      { label: '1. Pandhawa ka-1 (Pambarep):', accepted: ['puntadewa', 'yudhistira', 'yudistira'] },
+      { label: '2. Pandhawa ka-2 (Panenggak):', accepted: ['werkudara', 'bima'] },
+      { label: '3. Pandhawa ka-3 (Panengah):', accepted: ['arjuna', 'janaka'] },
+      { label: '4. Pandhawa ka-4 (Kembar):', accepted: ['nakula'] },
+      { label: '5. Pandhawa ka-5 (Ragil):', accepted: ['sadewa'] }
+    ],
+    explanation: `Urutan Pandhawa Lima yaiku:<br>1. <b>Puntadewa (Yudhistira)</b><br>2. <b>Werkudara (Bima)</b><br>3. <b>Arjuna (Janaka)</b><br>4. <b>Nakula</b><br>5. <b>Sadewa</b>`
+  },
+  {
+    num: 33, type: 'Uraian', cognitive: 'L2', topic: 'Gamelan',
+    text: `Sebutna <b>3 jenis piranti gamelan Jawa</b> lan terangna <b>carane ngunekake</b> (menggunakannya) ing kothak ngisor iki!`,
+    fields: [
+      { label: '1. Gamelan ka-1 & carane ngunekake (contoh: Gong - dithuthuk):', keywords: ['gong', 'saron', 'bonang', 'kenong', 'kendhang', 'kendang', 'suling', 'rebab', 'gender', 'gambang', 'thuthuk', 'tabuh', 'sebul', 'kebuk', 'gesek'] },
+      { label: '2. Gamelan ka-2 & carane ngunekake:', keywords: ['gong', 'saron', 'bonang', 'kenong', 'kendhang', 'kendang', 'suling', 'rebab', 'gender', 'gambang', 'thuthuk', 'tabuh', 'sebul', 'kebuk', 'gesek'] },
+      { label: '3. Gamelan ka-3 & carane ngunekake:', keywords: ['gong', 'saron', 'bonang', 'kenong', 'kendhang', 'kendang', 'suling', 'rebab', 'gender', 'gambang', 'thuthuk', 'tabuh', 'sebul', 'kebuk', 'gesek'] }
+    ],
+    explanation: `Tuladha 3 jenis gamelan Jawa lan carane ngunekake:<br>1. <b>Gong / Saron / Bonang</b>: carane dithuthuk (ditabuh).<br>2. <b>Kendhang</b>: carane dikebuk / ditepak nganggo tangan.<br>3. <b>Suling</b>: carane disebul.`
+  },
+  {
+    num: 34, type: 'Uraian', cognitive: 'L1', topic: 'Tembang dolanan',
+    text: `Sebutna <b>3 judul tembang dolanan</b> Jawa kang kokmangerteni ing kothak ngisor iki!`,
+    fields: [
+      { label: '1. Judul tembang dolanan kapisan:', accepted: ['gundhul pacul', 'gundul pacul', 'cublak cublak suweng', 'cublak-cublak suweng', 'menthog menthog', 'menthog-menthog', 'jamuran', 'padhang bulan', 'padang bulan', 'sluku sluku bathok', 'sluku-sluku bathok', 'lir ilir', 'lir-ilir', 'ilir ilir', 'ilir-ilir', 'jaranan', 'gugur gunung', 'suwe ora jamu', 'buta galak', 'kodok ngorek', 'kupuku kuwi', 'kidang talun'] },
+      { label: '2. Judul tembang dolanan kapindho:', accepted: ['gundhul pacul', 'gundul pacul', 'cublak cublak suweng', 'cublak-cublak suweng', 'menthog menthog', 'menthog-menthog', 'jamuran', 'padhang bulan', 'padang bulan', 'sluku sluku bathok', 'sluku-sluku bathok', 'lir ilir', 'lir-ilir', 'ilir ilir', 'ilir-ilir', 'jaranan', 'gugur gunung', 'suwe ora jamu', 'buta galak', 'kodok ngorek', 'kupuku kuwi', 'kidang talun'] },
+      { label: '3. Judul tembang dolanan katelu:', accepted: ['gundhul pacul', 'gundul pacul', 'cublak cublak suweng', 'cublak-cublak suweng', 'menthog menthog', 'menthog-menthog', 'jamuran', 'padhang bulan', 'padang bulan', 'sluku sluku bathok', 'sluku-sluku bathok', 'lir ilir', 'lir-ilir', 'ilir ilir', 'ilir-ilir', 'jaranan', 'gugur gunung', 'suwe ora jamu', 'buta galak', 'kodok ngorek', 'kupuku kuwi', 'kidang talun'] }
+    ],
+    explanation: `Tuladha tembang dolanan Jawa ing antarane: <b>Gundhul-Gundhul Pacul</b>, <b>Cublak-Cublak Suweng</b>, <b>Menthog-Menthog</b>, <b>Padhang Bulan</b>, <b>Jamuran</b>, lan <b>Sluku-Sluku Bathok</b>.`
+  },
+  {
+    num: 35, type: 'Uraian', cognitive: 'L3', topic: 'Adat budaya jawa',
+    text: `Sebutna <b>2 tuladha adat tradisi Jawa</b> kang isih lestari nganti saiki lan terangna kanthi ringkes kegiatane!`,
+    fields: [
+      { label: '1. Tuladha tradisi Jawa kapisan & kegiatane:', keywords: ['tedhak siten', 'sekaten', 'grebeg', 'sadranan', 'nyadran', 'mitoni', 'brokohan', 'ruwatan', 'syawalan', 'kenduri', 'slametan'] },
+      { label: '2. Tuladha tradisi Jawa kapindho & kegiatane:', keywords: ['tedhak siten', 'sekaten', 'grebeg', 'sadranan', 'nyadran', 'mitoni', 'brokohan', 'ruwatan', 'syawalan', 'kenduri', 'slametan'] }
+    ],
+    explanation: `Tuladha adat tradisi Jawa:<br>1. <b>Tedhak Siten</b>: upacara slametan nalika bayi umur pitung sasi pisanan ngambah lemah.<br>2. <b>Nyadran (Sadranan) / Sekaten</b>: tradisi ngresiki makam leluhur lan donga bebarengan sadurunge sasi Pasa, utawa pengetan Maulid Nabi ing Keraton.`
+  }
+];
+
+let state = {
+  nama: '',
+  kelas: '',
+  currentIdx: 0,
+  answers: {},
+  evaluated: {},
+  timeLeft: 120 * 60, // 120 menit = 02:00:00
+  timerId: null
+};
+
+function startQuiz() {
+  const nama = document.getElementById('input-nama').value.trim();
+  const kelas = document.getElementById('input-kelas').value.trim();
+  if (!nama || !kelas) {
+    document.getElementById('start-error').style.display = 'block';
+    return;
+  }
+  state.nama = nama;
+  state.kelas = kelas;
+  document.getElementById('screen-start').classList.add('hidden');
+  document.getElementById('screen-exam').classList.remove('hidden');
+  document.getElementById('bottom-nav').classList.remove('hidden');
+  document.getElementById('disp-student').textContent = `${nama} • Kelas ${kelas}`;
+  buildMap();
+  renderQuestion();
+  startTimer();
+}
+
+function startTimer() {
+  updateTimerUI();
+  state.timerId = setInterval(() => {
+    state.timeLeft--;
+    updateTimerUI();
+    if (state.timeLeft <= 0) {
+      clearInterval(state.timerId);
+      submitQuiz();
+    }
+  }, 1000);
+}
+
+function updateTimerUI() {
+  const h = Math.floor(state.timeLeft / 3600);
+  const m = Math.floor((state.timeLeft % 3600) / 60);
+  const s = state.timeLeft % 60;
+  const el = document.getElementById('timer-display');
+  el.textContent = `⏱️ ${String(h).padStart(2,'0')}:${String(m).padStart(2,'0')}:${String(s).padStart(2,'0')}`;
+  if (state.timeLeft <= 300) el.classList.add('urgent');
+}
+
+function buildMap() {
+  const grid = document.getElementById('map-grid');
+  grid.innerHTML = questions.map((q, idx) => {
+    let cls = 'map-btn';
+    if (idx === state.currentIdx) cls += ' active';
+    if (state.evaluated[idx] === true) cls += ' answered-correct';
+    else if (state.evaluated[idx] === false) cls += ' answered-wrong';
+    return `<button class="${cls}" onclick="goToQuestion(${idx})">${q.num}</button>`;
+  }).join('');
+  const answeredCount = Object.keys(state.evaluated).length;
+  document.getElementById('disp-progress').textContent = `Terjawab: ${answeredCount} / ${questions.length}`;
+}
+
+function toggleMap() {
+  document.getElementById('question-map-card').classList.toggle('hidden');
+}
+
+function goToQuestion(idx) {
+  state.currentIdx = idx;
+  renderQuestion();
+  buildMap();
+}
+
+function prevQuestion() {
+  if (state.currentIdx > 0) goToQuestion(state.currentIdx - 1);
+}
+
+function nextQuestion() {
+  if (state.currentIdx < questions.length - 1) goToQuestion(state.currentIdx + 1);
+}
+
+function renderQuestion() {
+  const idx = state.currentIdx;
+  const q = questions[idx];
+  const card = document.getElementById('question-card');
+  const isEvaluated = idx in state.evaluated;
+  const isCorrect = state.evaluated[idx];
+
+  const typeLabel = q.type === 'PG' ? 'Pilihan Ganda' :
+                    q.type === 'Isian' ? 'Isian Singkat' : 'Uraian';
+
+  let bodyHTML = `
+    <div class="q-header">
+      <div style="display:flex; gap:6px; align-items:center; flex-wrap:wrap;">
+        <span class="q-num-badge">Soal No. ${q.num}</span>
+        <span class="q-type-badge">${typeLabel}</span>
+      </div>
+      <span class="q-cog-badge">${q.topic} • ${q.cognitive}</span>
+    </div>
+  `;
+
+  if (q.stimulus) {
+    bodyHTML += q.stimulus;
+  }
+
+  bodyHTML += `<div class="q-text">${q.text}</div>`;
+
+  if (q.type === 'PG') {
+    const letters = ['A', 'B', 'C'];
+    const userAns = state.answers[idx];
+    if (q.isVisualOptions) {
+      bodyHTML += `<div class="visual-options-grid">`;
+      q.options.forEach((opt, oIdx) => {
+        let cls = 'visual-option-card';
+        if (userAns === oIdx) cls += ' selected';
+        if (isEvaluated) {
+          if (oIdx === q.answer) cls += ' correct-opt';
+          else if (userAns === oIdx && oIdx !== q.answer) cls += ' wrong-opt';
+        }
+        bodyHTML += `
+          <div class="${cls}" onclick="selectPG(${idx}, ${oIdx})">
+            <div style="font-weight:900; color:#0f766e; margin-bottom:4px;">${letters[oIdx]}</div>
+            ${opt.svg}
+            <div style="font-size:0.82rem; font-weight:700; margin-top:4px;">${opt.label}</div>
+          </div>`;
+      });
+      bodyHTML += `</div>`;
+    } else {
+      bodyHTML += `<div class="options-list">`;
+      q.options.forEach((opt, oIdx) => {
+        let cls = 'option-item';
+        if (userAns === oIdx) cls += ' selected';
+        if (isEvaluated) {
+          if (oIdx === q.answer) cls += ' correct-opt';
+          else if (userAns === oIdx && oIdx !== q.answer) cls += ' wrong-opt';
+        }
+        bodyHTML += `
+          <div class="${cls}" onclick="selectPG(${idx}, ${oIdx})">
+            <div class="opt-marker">${letters[oIdx]}</div>
+            <div class="opt-label-text">${opt}</div>
+          </div>`;
+      });
+      bodyHTML += `</div>`;
+    }
+  } else {
+    const savedVals = state.answers[idx] || q.fields.map(() => '');
+    bodyHTML += `<div class="input-boxes-wrap">`;
+    q.fields.forEach((f, fIdx) => {
+      if (q.type === 'Uraian') {
+        bodyHTML += `
+          <div class="sub-input-group">
+            <label class="sub-input-label">${f.label}</label>
+            <textarea class="answer-textarea" oninput="saveTextInput(${idx}, ${fIdx}, this.value)" placeholder="Tuliskan jawabanmu di sini...">${savedVals[fIdx] || ''}</textarea>
+          </div>`;
+      } else {
+        bodyHTML += `
+          <div class="sub-input-group">
+            <label class="sub-input-label">${f.label}</label>
+            <input type="text" class="answer-input" value="${savedVals[fIdx] || ''}" oninput="saveTextInput(${idx}, ${fIdx}, this.value)" placeholder="Ketik jawaban singkat di sini...">
+          </div>`;
+      }
+    });
+    bodyHTML += `</div>`;
+    bodyHTML += `<button class="btn btn-success" style="margin-top:12px; width:100%;" onclick="checkTextAnswer(${idx})">✔️ Periksa Jawaban</button>`;
+  }
+
+  if (isEvaluated) {
+    bodyHTML += `
+      <div class="feedback-box ${isCorrect ? 'feedback-correct' : 'feedback-wrong'}">
+        <div class="feedback-title">${isCorrect ? '✅ JAWABAN BENAR' : '❌ JAWABAN SALAH'}</div>
+        <div class="feedback-exp"><strong>Pembahasan:</strong><br>${q.explanation}</div>
+      </div>`;
+  }
+
+  card.innerHTML = bodyHTML;
+  document.getElementById('btn-prev').disabled = idx === 0;
+  document.getElementById('btn-prev').style.opacity = idx === 0 ? '0.5' : '1';
+  document.getElementById('btn-next').disabled = idx === questions.length - 1;
+  document.getElementById('btn-next').style.opacity = idx === questions.length - 1 ? '0.5' : '1';
+}
+
+function selectPG(qIdx, oIdx) {
+  state.answers[qIdx] = oIdx;
+  const isCorrect = oIdx === questions[qIdx].answer;
+  state.evaluated[qIdx] = isCorrect;
+  playSound(isCorrect);
+  renderQuestion();
+  buildMap();
+}
+
+function saveTextInput(qIdx, fIdx, val) {
+  if (!state.answers[qIdx]) state.answers[qIdx] = questions[qIdx].fields.map(() => '');
+  state.answers[qIdx][fIdx] = val;
+}
+
+function normalizeStr(s) {
+  return String(s || '').toLowerCase().trim().replace(/[.!?,"'()]/g, '').replace(/\s+/g, ' ');
+}
+
+function checkTextAnswer(qIdx) {
+  const q = questions[qIdx];
+  const vals = state.answers[qIdx] || [];
+  if (vals.some(v => !v || !v.trim())) {
+    alert('Harap lengkapi semua kotak jawaban terlebih dahulu!');
+    return;
+  }
+
+  const normalizedVals = vals.map(v => normalizeStr(v));
+  // Pastikan jawaban tidak kembar untuk soal multi-isian sejenis (No 17, 33, 34, 35)
+  if (q.fields.length > 1 && [17, 33, 34, 35].includes(q.num)) {
+    const uniqueVals = new Set(normalizedVals);
+    if (uniqueVals.size < q.fields.length) {
+      state.evaluated[qIdx] = false;
+      playSound(false);
+      renderQuestion();
+      buildMap();
+      return;
+    }
+  }
+
+  const isCorrect = q.fields.every((f, i) => {
+    const userVal = normalizedVals[i];
+    if (f.accepted) {
+      return f.accepted.some(acc => normalizeStr(acc) === userVal);
+    } else if (f.keywords) {
+      return userVal.length >= 3 && f.keywords.some(kw => userVal.includes(kw.toLowerCase()));
+    }
+    return false;
+  });
+
+  state.evaluated[qIdx] = isCorrect;
+  playSound(isCorrect);
+  renderQuestion();
+  buildMap();
+}
+
+function openConfirmModal() {
+  const answered = Object.keys(state.evaluated).length;
+  const remaining = questions.length - answered;
+  document.getElementById('modal-unanswered-info').textContent =
+    remaining > 0 ? `Masih ada ${remaining} soal yang belum diperiksa/dijawab.` : `Semua 35 soal sudah dikerjakan dengan baik!`;
+  document.getElementById('confirm-modal').classList.add('show');
+}
+
+function closeConfirmModal() {
+  document.getElementById('confirm-modal').classList.remove('show');
+}
+
+function submitQuiz() {
+  closeConfirmModal();
+  if (state.timerId) clearInterval(state.timerId);
+
+  let correctCount = 0;
+  questions.forEach((q, idx) => {
+    if (state.evaluated[idx] === true) correctCount++;
+  });
+  const wrongCount = questions.length - correctCount;
+  const score = Math.round((correctCount / questions.length) * 100);
+
+  document.getElementById('screen-exam').classList.add('hidden');
+  document.getElementById('bottom-nav').classList.add('hidden');
+  document.getElementById('screen-result').classList.remove('hidden');
+
+  document.getElementById('res-identity').textContent = `${state.nama} • Kelas ${state.kelas}`;
+  document.getElementById('res-score').textContent = score;
+  document.getElementById('res-correct').textContent = correctCount;
+  document.getElementById('res-wrong').textContent = wrongCount;
+}
+
+function toggleFullReview() {
+  const cont = document.getElementById('full-review-container');
+  cont.classList.toggle('hidden');
+  if (!cont.classList.contains('hidden') && !cont.innerHTML) {
+    cont.innerHTML = `<h3 style="color:#0f766e; margin-bottom:12px;">Pembahasan Lengkap 35 Soal</h3>` +
+      questions.map((q, idx) => {
+        const ok = state.evaluated[idx] === true;
+        return `
+          <div style="border:2px solid ${ok ? '#6ee7b7' : '#fca5a5'}; background:${ok ? '#f0fdf4' : '#fef2f2'}; border-radius:14px; padding:12px; margin-bottom:12px;">
+            <div style="font-weight:800; color:${ok ? '#065f46' : '#991b1b'}; margin-bottom:4px;">
+              No. ${q.num} (${q.type} • ${q.topic} • ${q.cognitive}) — ${ok ? '✅ BENAR' : '❌ SALAH / BELUM DIJAWAB'}
+            </div>
+            ${q.stimulus ? `<div style="margin-top:6px;">${q.stimulus}</div>` : ''}
+            <div style="font-size:0.95rem; font-weight:600; margin:6px 0;">${q.text}</div>
+            <div style="font-size:0.92rem; background:#fff; padding:9px 11px; border-radius:10px; border:1px solid #e2e8f0;">
+              <strong>Pembahasan:</strong><br>${q.explanation}
+            </div>
+          </div>`;
+      }).join('');
+  }
+}
+</script>
+</body>
+</html>
